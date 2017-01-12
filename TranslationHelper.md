@@ -3,7 +3,8 @@
 *対象のMod内にある `name` や `description` などをリストアップし、poファイル をつくります*       
 `cdda-modding-helper -p <targetModPath> [outFile]`       
 出力先の指定がない場合はカレントディレクトリに出力されます        
-	
+
+
 
 この poファイル は完全でないので、msgcat で以下のように指定して繋ぎ合わせる必要があります       
 `msgcat --use-first -o <outFile.po> <master.po> <partial.po>`      

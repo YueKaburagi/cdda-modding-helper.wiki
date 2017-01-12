@@ -1,6 +1,6 @@
 
 ## 簡易ブラウザ v1.2.0
-find 機能を使う場合は \_\_config.json に "cdda\_root" の指定が   
+find 機能を使う場合は [\_\_config.json](__config.json) に "cdda\_root" の指定が   
 lookup 機能を使う場合は それに加えて "po\_path" の指定が     
 それぞれ必要です   
 これらは実行時引数として渡すことも可能です  

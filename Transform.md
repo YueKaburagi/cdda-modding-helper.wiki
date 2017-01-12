@@ -2,7 +2,7 @@
 ## json変換 v1.0.0
 実行時引数で指定されたディレクトリ以下にあるjsonファイルを変換します   
 `cdda-modding-helper <targetDir> [destDir]`    
-`destDir`が省略された場合は、\_\_config.json の`destination`を参照します     
+`destDir`が省略された場合は、[\_\_config.json](__config.json) の`destination`を参照します     
 `destination` も存在しなければ `targetDir/transformed/` に出力します
 
 処理順は   
@@ -44,7 +44,7 @@ __template.json にこのようにある場合、以下のJSONオブジェクト
 
 ### 読み込み/import v1.4.0
 *cdda本体に同梱されている様なjsonオブジェクトを流用します*       
-__config.json に `"cdda_json_root"` の指定が必要です   
+[\_\_config.json](__config.json) に `"cdda_json_root"` の指定が必要です   
 以下のようにある場合、ragのレシピをcdda_json_root以下から探して、そのオブジェクト定義で参照できるようにします   
 ```json
 {
@@ -121,6 +121,6 @@ __replace定義でキーに対応する値を配列で与えたときは、若�
 どちらの場合でも置換先が未定義の場合 warning を表示してそのままにします   
 
 ### おまけ
-接頭辞/prefix "\_\_" が付けられているキーは最後に全部消されるので、   
+接頭辞 "\_\_" が付けられているキーは最後に全部消されるので、   
 replace や import での一時利用フィールドとして "\_\_" からはじまる文字列をキーに指定するのがオススメです   
 
