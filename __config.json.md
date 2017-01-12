@@ -27,6 +27,7 @@ uses: `browser`
 どのセットをデフォルトで使用するかをここで指定できます
 デフォルト以外の version を参照したい場合は、実行時引数に `-w <version>` を加えてください  
 
+--------
 
 - **"cdda_root"**  
 cddaのフォルダの場所を指定します      
@@ -35,9 +36,8 @@ uses: `browser`
 - **"po_path"**   
 任意のpoファイルを指定します    
 ブラウザの `lookup` で使う辞書のデフォルト値です    
-
-"po_path"で指定するpoファイルは `msgunfmt` などを使って予めmoファイルから変換しておいてください   
-moファイルは cdda/lang/ 以下にあると思います   
+*"po_path"で指定するpoファイルは `msgunfmt` などを使って予めmoファイルから変換しておいてください*   
+*moファイルは cdda/lang/ 以下にあると思います*   
 uses: `browser`  
 - **"translation_targets"**  
 翻訳対象とするキーを列挙します  
