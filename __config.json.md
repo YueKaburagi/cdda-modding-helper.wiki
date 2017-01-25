@@ -2,6 +2,17 @@
 ## \_\_config.json
 
 \_\_config.json はカレントディレクトリに置いてください   
+### typeA
+```json
+{
+    "console_encoding": "windows-31j",
+    "destination": "/path/to/cdda/data/mods",
+    "cdda_root": "/path/to/cdda/",
+    "po_path": "/path/to/po_file.po",
+    "translation_targets": ["name","descripion",...]
+}
+```
+### typeB
 ```json
 {
     "default_version": "#6024",
