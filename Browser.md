@@ -1,12 +1,12 @@
 
-## 簡易ブラウザ v1.2.0
+# 簡易ブラウザ v1.2.0〜
 find 機能を使う場合は [\_\_config.json](__config.json) に "cdda\_root" の指定が   
 lookup 機能を使う場合は それに加えて "po\_path" の指定が     
 それぞれ必要です   
 これらは実行時引数として渡すことも可能です  
 `cdda-modding-helper -b [<cdda/data/json/> [<***.po>]]`   
 
-### command / コマンド
+## command / コマンド
 
 - `find [option|quantifier...]`   
  cdda_root 以下の全部のjsonファイルにあるオブジェクトから検索します   
@@ -16,7 +16,7 @@ lookup 機能を使う場合は それに加えて "po\_path" の指定が
 - `exit`   
  終了する   
 
-### quantifier / 限定子
+## quantifier / 限定子
 `<value>` は文字列として扱います (=[1,2,3]のように指定されても配列ではなく文字列)   
 
 #### 完全一致検索
@@ -37,7 +37,7 @@ lookup 機能を使う場合は それに加えて "po\_path" の指定が
 - `no <quantifier>`   
  直後の限定子を否定する   
 
-### option / オプション   
+## option / オプション   
 #### 表示数
 - `up to <number>`   
  検索結果の最大表示数を変更する デフォルトでは25   
